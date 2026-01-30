@@ -46,7 +46,7 @@ class MainActivity : AppCompatActivity() {
                 result.text = String.format("Fahrenheit : %.2f",celsius)
             }
             else{
-                result.text = "Please Enter Temperature"
+                result.text = "Please Enter temperature"
             }
         }
 
